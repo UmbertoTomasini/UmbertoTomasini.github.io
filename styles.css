@@ -194,7 +194,7 @@ code {
   height: 196px;
   border-radius: 50%;
   object-fit: cover;
-  object-position: center 20%;
+  object-position: center center;
   border: 3px solid var(--border);
   box-shadow: var(--shadow);
   margin-bottom: 1.15rem;
