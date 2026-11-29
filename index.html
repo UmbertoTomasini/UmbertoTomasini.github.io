@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Umberto Tomasini — Applied AI Scientist</title>
+  <meta name="description" content="Umberto Tomasini — Applied AI Scientist at Mistral AI in Paris working on multimodal foundation models, video understanding, and representation learning." />
+  <meta property="og:title" content="Umberto Tomasini" />
+  <meta property="og:description" content="Applied AI Scientist at Mistral AI working on multimodal pretraining, video understanding, and embedding models." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://umbertotomasini.github.io/" />
+  <meta property="og:image" content="https://umbertotomasini.github.io/assets/avatar.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const theme = saved || (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#about">Umberto Tomasini</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#news">News</a>
+        <a href="#experience">Experience</a>
+        <a href="#publications">Work</a>
+        <a href="#talks">Talks</a>
+        <a href="cv.pdf" target="_blank" rel="noopener">CV</a>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme" title="Toggle light/dark mode">
+          <i class="fa-solid fa-moon" id="theme-icon"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section hero">
+      <div class="container hero-grid">
+        <aside class="profile-col">
+          <img class="avatar" src="assets/avatar.jpg" alt="Umberto Tomasini" width="200" height="200" />
+          <h1 class="profile-name">Umberto Tomasini</h1>
+          <p class="profile-role">Applied AI Scientist</p>
+          <p class="profile-org">Mistral AI &middot; Paris, France</p>
+          <ul class="social-row" aria-label="Social and academic links">
+            <li><a href="mailto:umbertomaria.tomasini@gmail.com" title="Email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></li>
+            <li><a href="https://scholar.google.com/citations?user=cQqn1TQAAAAJ" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar"><i class="fa-solid fa-graduation-cap"></i></a></li>
+            <li><a href="https://github.com/UmbertoTomasini" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+            <li><a href="https://huggingface.co/umberto-tomasini" target="_blank" rel="noopener" title="Hugging Face" aria-label="Hugging Face"><i class="fa-solid fa-cube"></i></a></li>
+            <li><a href="https://www.linkedin.com/in/umberto-maria-tomasini-4289671aa/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+            <li><a href="https://x.com/umt841" target="_blank" rel="noopener" title="X / Twitter" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a></li>
+            <li><a href="cv.pdf" target="_blank" rel="noopener" title="Curriculum Vitae (PDF)" aria-label="CV"><span class="cv-pill">CV</span></a></li>
+          </ul>
+        </aside>
+
+        <div class="bio-col">
+          <h2 class="greeting">Ciao &#128075;</h2>
+          <p class="lead">
+            I am an Applied AI Scientist at <a href="https://mistral.ai/" target="_blank" rel="noopener">Mistral AI</a> in Paris, where I work on multimodal foundation models, video understanding, and vision-language representation learning.
+          </p>
+          <p>
+            My work sits at the intersection of large-scale empirical training and understanding how neural networks learn structured data. At Mistral, I work on multimodal pretraining and video pipelines across vision-language and embedding models, including leading the training and release of <a href="https://huggingface.co/mistralai/mistral-multimodal-embed-1B" target="_blank" rel="noopener">Clipstral</a> and the <a href="https://huggingface.co/datasets/mistralai/vstar-classification" target="_blank" rel="noopener">vstar-classification</a> benchmark.
+          </p>
+          <p>
+            Previously, I completed a PhD at <a href="https://www.epfl.ch/" target="_blank" rel="noopener">EPFL</a> advised by Prof.&nbsp;Matthieu Wyart, studying scaling laws, compositional generalization, and task-invariant representations in deep learning, alongside discrete diffusion for protein design. During my PhD, I spent a summer as an Applied Scientist Intern at AWS AI Labs in Pasadena working on LLM reasoning with constraints and discrete diffusion. Before Switzerland, I studied physics at the University of Padova and the Galilean School of Higher Education (SGSS).
+          </p>
+
+          <div class="about-subgrid">
+            <div>
+              <h3>Interests</h3>
+              <ul class="clean-list">
+                <li>Multimodal foundation models</li>
+                <li>Video understanding &amp; representation learning</li>
+                <li>Scaling laws &amp; deep learning theory</li>
+                <li>Generative &amp; discrete diffusion models</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Education</h3>
+              <ul class="edu-list">
+                <li>
+                  <i class="fa-solid fa-graduation-cap edu-icon"></i>
+                  <div>
+                    <div class="edu-title">PhD in Physics (Machine Learning), 2020&ndash;2025</div>
+                    <div class="edu-sub">EPFL, Lausanne</div>
+                  </div>
+                </li>
+                <li>
+                  <i class="fa-solid fa-graduation-cap edu-icon"></i>
+                  <div>
+                    <div class="edu-title">Excellence School Diploma, 2015&ndash;2021</div>
+                    <div class="edu-sub">Galilean School of Higher Education (SGSS), Padova</div>
+                  </div>
+                </li>
+                <li>
+                  <i class="fa-solid fa-graduation-cap edu-icon"></i>
+                  <div>
+                    <div class="edu-title">MSc &amp; BSc in Physics, 2015&ndash;2020</div>
+                    <div class="edu-sub">University of Padova (110/110 cum laude)</div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="news" class="section section-alt">
+      <div class="container narrow">
+        <h2 class="section-title">News</h2>
+        <ul class="news-list">
+          <li>
+            <span class="news-date">2026</span>
+            <span>Released <a href="https://huggingface.co/mistralai/mistral-multimodal-embed-1B" target="_blank" rel="noopener">Clipstral</a> (<code>mistral-multimodal-embed-1B</code>), a state-of-the-art image and video embedding model, along with the <a href="https://huggingface.co/datasets/mistralai/vstar-classification" target="_blank" rel="noopener">vstar-classification</a> image classification dataset on Hugging Face.</span>
+          </li>
+          <li>
+            <span class="news-date">Oct 2025</span>
+            <span>Joined <a href="https://mistral.ai/" target="_blank" rel="noopener">Mistral AI</a> in Paris as an Applied AI Scientist working on multimodal pretraining and video understanding.</span>
+          </li>
+          <li>
+            <span class="news-date">Jan 2025</span>
+            <span>Completed my PhD at EPFL on scaling laws, compositional data, and generalization in deep learning.</span>
+          </li>
+          <li>
+            <span class="news-date">Jul 2024</span>
+            <span>Started an Applied Scientist internship at AWS AI Labs in Pasadena, California, working on constrained reasoning with LLMs and discrete diffusion.</span>
+          </li>
+          <li>
+            <span class="news-date">May 2024</span>
+            <span>Our paper on the <a href="https://arxiv.org/abs/2404.10727" target="_blank" rel="noopener">Sparse Random Hierarchy Model</a> was selected as an <strong>ICML 2024 Spotlight</strong> (top 2% of 9,500 submissions).</span>
+          </li>
+          <li>
+            <span class="news-date">2024</span>
+            <span><a href="https://journals.aps.org/prx/pdf/10.1103/PhysRevX.14.031001" target="_blank" rel="noopener">How Deep Neural Networks Learn Compositional Data: The Random Hierarchy Model</a> published in <em>Physical Review X</em>.</span>
+          </li>
+          <li>
+            <span class="news-date">2022</span>
+            <span><a href="https://arxiv.org/abs/2202.03348" target="_blank" rel="noopener">Spectral bias in Laplace Kernel Ridge Regression</a> accepted as an <strong>ICML 2022 Spotlight</strong>, and awarded the EPFL Basic Science Dean's Award for Excellence in Teaching (top 1.5%).</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container narrow">
+        <h2 class="section-title">Experience</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-head">
+              <div>
+                <h3>Applied AI Scientist</h3>
+                <p class="timeline-org">Mistral AI &middot; Paris, France</p>
+              </div>
+              <span class="timeline-date">Oct 2025 &ndash; Present</span>
+            </div>
+            <ul class="bullet-list">
+              <li>First author and main lead of <a href="https://huggingface.co/mistralai/mistral-multimodal-embed-1B" target="_blank" rel="noopener">Clipstral</a>, an image and video embedder achieving state-of-the-art retrieval and classification performance among frontier labs; led 512-GPU training, data curation, and evaluation (including releasing <a href="https://huggingface.co/datasets/mistralai/vstar-classification" target="_blank" rel="noopener">vstar-classification</a>).</li>
+              <li>Contributed to the development of the first video training, evaluation, and contrastive training pipelines across the stack, post-trained VLMs on video understanding, and curated large video and image datasets.</li>
+              <li>Technical lead of 2&ndash;3 person teams on client projects for VLM and multimodal embedding training.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-head">
+              <div>
+                <h3>Applied Scientist Intern</h3>
+                <p class="timeline-org">AWS AI Labs &middot; Pasadena, CA, USA</p>
+              </div>
+              <span class="timeline-date">Jul &ndash; Oct 2024</span>
+            </div>
+            <ul class="bullet-list">
+              <li>Proposed a framework using LLMs as theory solvers for language to improve constrained reasoning (such as planning), achieving 10&ndash;20% relative gains on open-weight LLMs and a filed U.S. patent (<em>Language Model Theory Solvers</em>).</li>
+              <li>Led a feasibility study evaluating discrete diffusion models for the team's NLP projects.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-head">
+              <div>
+                <h3>PhD Researcher in Physics (Machine Learning)</h3>
+                <p class="timeline-org">EPFL &middot; Lausanne, Switzerland</p>
+              </div>
+              <span class="timeline-date">2020 &ndash; Jan 2025</span>
+            </div>
+            <ul class="bullet-list">
+              <li>Advised by Prof. Matthieu Wyart. Studied scaling laws and generalization in deep learning across vision and text, characterized task-invariant deep representations, and explored discrete diffusion for protein design.</li>
+              <li>Authored 5 peer-reviewed papers (4 first-author), presented at 12 scientific venues including ICML and ICLR, taught Statistical Physics each semester, and mentored 2 ML students.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications" class="section section-alt">
+      <div class="container narrow">
+        <h2 class="section-title">Open Releases &amp; Publications</h2>
+
+        <h3 class="sub-heading">Open Models &amp; Datasets</h3>
+        <div class="pub-list">
+          <article class="pub-item">
+            <div class="pub-title">
+              <a href="https://huggingface.co/mistralai/mistral-multimodal-embed-1B" target="_blank" rel="noopener">Clipstral (mistral-multimodal-embed-1B)</a>
+              <span class="badge">Model Release</span>
+            </div>
+            <p class="pub-desc">State-of-the-art image and video embedding model trained at Mistral AI for multimodal retrieval and classification. First author and main lead.</p>
+            <div class="pub-links">
+              <a class="chip" href="https://huggingface.co/mistralai/mistral-multimodal-embed-1B" target="_blank" rel="noopener"><i class="fa-solid fa-cube"></i> Hugging Face</a>
+            </div>
+          </article>
+
+          <article class="pub-item">
+            <div class="pub-title">
+              <a href="https://huggingface.co/datasets/mistralai/vstar-classification" target="_blank" rel="noopener">vstar-classification</a>
+              <span class="badge">Dataset Release</span>
+            </div>
+            <p class="pub-desc">Open image classification evaluation dataset released alongside Clipstral to benchmark fine-grained visual recognition.</p>
+            <div class="pub-links">
+              <a class="chip" href="https://huggingface.co/datasets/mistralai/vstar-classification" target="_blank" rel="noopener"><i class="fa-solid fa-database"></i> Hugging Face</a>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="sub-heading">Peer-Reviewed Publications</h3>
+        <div class="pub-list">
+          <article class="pub-item">
+            <div class="pub-title">
+              <a href="https://arxiv.org/abs/2404.10727" target="_blank" rel="noopener">How Deep Networks Learn Sparse and Hierarchical Data: the Sparse Random Hierarchy Model</a>
+              <span class="badge badge-accent">ICML 2024 &middot; Spotlight</span>
+            </div>
+            <p class="pub-authors"><strong>Umberto M. Tomasini</strong>, Matthieu Wyart</p>
+            <p class="pub-desc">Introduces a sparse hierarchical data model to analyze how deep networks separate informative features from noise and scale sample complexity.</p>
+            <div class="pub-links">
+              <a class="chip" href="https://arxiv.org/abs/2404.10727" target="_blank" rel="noopener">arXiv</a>
+              <a class="chip" href="https://proceedings.mlr.press/v235/tomasini24a.html" target="_blank" rel="noopener">PMLR</a>
+              <a class="chip" href="https://github.com/UmbertoTomasini/sparse_hierarchy_model" target="_blank" rel="noopener">Code</a>
+              <button class="chip cite-btn" type="button" data-cite="tomasini2024sparse">Cite</button>
+            </div>
+          </article>
+
+          <article class="pub-item">
+            <div class="pub-title">
+              <a href="https://journals.aps.org/prx/pdf/10.1103/PhysRevX.14.031001" target="_blank" rel="noopener">How Deep Neural Networks Learn Compositional Data: The Random Hierarchy Model</a>
+              <span class="badge">Physical Review X &middot; 2024</span>
+            </div>
+            <p class="pub-authors">Francesco Cagnetta, Leonardo Petrini, <strong>Umberto M. Tomasini</strong>, Alessandro Favero, Matthieu Wyart</p>
+            <p class="pub-desc">Characterizes how deep neural networks build hierarchical representations and achieve exponential gains in sample complexity on compositional tasks.</p>
+            <div class="pub-links">
+              <a class="chip" href="https://arxiv.org/abs/2307.02129" target="_blank" rel="noopener">arXiv</a>
+              <a class="chip" href="https://journals.aps.org/prx/pdf/10.1103/PhysRevX.14.031001" target="_blank" rel="noopener">PRX</a>
+              <a class="chip" href="https://github.com/UmbertoTomasini/random-hierarchy-model" target="_blank" rel="noopener">Code</a>
+              <button class="chip cite-btn" type="button" data-cite="cagnetta2024rhm">Cite</button>
+            </div>
+          </article>
+
+          <article class="pub-item">
+            <div class="pub-title">
+              <a href="https://arxiv.org/abs/2210.01506" target="_blank" rel="noopener">How Deep Convolutional Neural Networks Lose Spatial Information with Training</a>
+              <span class="badge">ML: Science &amp; Technology &middot; 2023</span>
+            </div>
+            <p class="pub-authors"><strong>Umberto M. Tomasini</strong>, Leonardo Petrini, Francesco Cagnetta, Matthieu Wyart</p>
+            <p class="pub-desc">Shows how trained CNNs progressively become insensitive to task-irrelevant spatial deformations and links representation stability to generalization.</p>
+            <div class="pub-links">
+              <a class="chip" href="https://arxiv.org/abs/2210.01506" target="_blank" rel="noopener">arXiv</a>
+              <a class="chip" href="https://iopscience.iop.org/article/10.1088/2632-2153/ad092c/meta" target="_blank" rel="noopener">Journal</a>
+              <a class="chip" href="https://github.com/UmbertoTomasini/scale_detection_1d" target="_blank" rel="noopener">Code</a>
+              <button class="chip cite-btn" type="button" data-cite="tomasini2023spatial">Cite</button>
+            </div>
+          </article>
+
+          <article class="pub-item">
+            <div class="pub-title">
+              <a href="https://arxiv.org/abs/2202.03348" target="_blank" rel="noopener">Failure and Success of the Spectral Bias Prediction for Laplace Kernel Ridge Regression: the Case of Low-Dimensional Data</a>
+              <span class="badge badge-accent">ICML 2022 &middot; Spotlight</span>
+            </div>
+            <p class="pub-authors"><strong>Umberto M. Tomasini</strong>, Antonio Sclocchi, Matthieu Wyart</p>
+            <p class="pub-desc">Pinpoints when spectral bias theory succeeds or breaks down for Laplace Kernel Ridge Regression on low-dimensional structured data.</p>
+            <div class="pub-links">
+              <a class="chip" href="https://arxiv.org/abs/2202.03348" target="_blank" rel="noopener">arXiv</a>
+              <a class="chip" href="https://github.com/UmbertoTomasini/KRR_FailureSuccess_Spectral_bias" target="_blank" rel="noopener">Code</a>
+              <button class="chip cite-btn" type="button" data-cite="tomasini2022spectral">Cite</button>
+            </div>
+          </article>
+
+          <article class="pub-item">
+            <div class="pub-title">
+              <a href="https://link.springer.com/article/10.1140/epjs/s11734-021-00158-1" target="_blank" rel="noopener">Predictors and Predictands of Linear Response in Spatially Extended Systems</a>
+              <span class="badge">Eur. Phys. J. Spec. Top. &middot; 2021</span>
+            </div>
+            <p class="pub-authors"><strong>Umberto M. Tomasini</strong>, Valerio Lucarini</p>
+            <p class="pub-desc">Applies statistical physics response theory to predict forced responses in spatially extended and nonlinear climate models.</p>
+            <div class="pub-links">
+              <a class="chip" href="https://link.springer.com/article/10.1140/epjs/s11734-021-00158-1" target="_blank" rel="noopener">Journal</a>
+              <button class="chip cite-btn" type="button" data-cite="tomasini2021response">Cite</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="talks" class="section">
+      <div class="container narrow">
+        <h2 class="section-title">Talks &amp; Beyond Research</h2>
+        <div class="two-col">
+          <div>
+            <h3 class="sub-heading">Selected Talks &amp; Outreach</h3>
+            <ul class="compact-list">
+              <li><span class="year-tag">2024</span> Invited talk, Technical University of Munich (TUM), Munich</li>
+              <li><span class="year-tag">2023</span> Talk, <a href="https://cargese2023.github.io/" target="_blank" rel="noopener">Statistical Physics &amp; Machine Learning</a>, Carg&egrave;se</li>
+              <li><span class="year-tag">2023</span> Poster &amp; Travel Grant, Princeton ML Theory Summer School, Princeton</li>
+              <li><span class="year-tag">2023</span> Poster, Physics4ML Workshop at ICLR 2023, Kigali</li>
+              <li><span class="year-tag">2023</span> Interview (Italian), <a href="https://www.sulpanaro.net/2023/10/umberto-tomasini-da-mirandola-alla-svizzera-dalla-fisica-alla-teoria-dellintelligenza-artificiale/" target="_blank" rel="noopener">Dalla Fisica alla teoria dell'Intelligenza Artificiale</a></li>
+              <li><span class="year-tag">2022</span> Poster, <a href="https://leshouches2022.github.io/" target="_blank" rel="noopener">Les Houches Summer School on Statistical Physics &amp; ML</a></li>
+              <li><span class="year-tag">2022</span> Talk, Physics of Data Workshop, Venice &middot; Poster, Simons Collaboration, New York</li>
+              <li><span class="year-tag">2021</span> Academic visit at SISSA (Prof. Laio) &middot; Talk at Univ. of Reading SIAM-IMA</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="sub-heading">Volunteering &amp; Reading</h3>
+            <ul class="compact-list">
+              <li><span class="year-tag">2024</span> <strong>Food Not Bombs</strong>, Los Angeles &mdash; prepared and distributed meals in Skid Row.</li>
+              <li><span class="year-tag">2022</span> <strong>A Drop in the Ocean</strong>, Krakow &mdash; distributed clothing to refugees from the Ukraine war.</li>
+              <li><span class="year-tag">2020</span> <strong>CSV Padova</strong> &mdash; coordinated 60 volunteers for 5 weeks during COVID-19 to distribute shopping vouchers to 750 families.</li>
+            </ul>
+            <p class="reading-note">
+              Outside research, I read a lot &mdash; you can see what I am reading on <a href="https://www.goodreads.com/user/show/141227629-umberto-tomasini" target="_blank" rel="noopener">Goodreads</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Umberto Tomasini</span>
+      <span>Paris, France &middot; <a href="mailto:umbertomaria.tomasini@gmail.com">umbertomaria.tomasini@gmail.com</a></span>
+    </div>
+  </footer>
+
+  <div id="cite-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="cite-modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="cite-modal-title">BibTeX Citation</h3>
+        <button class="modal-close" type="button" data-close-modal aria-label="Close">&times;</button>
+      </div>
+      <pre id="cite-text" class="cite-pre"></pre>
+      <div class="modal-actions">
+        <button id="copy-cite" class="btn-primary" type="button">Copy BibTeX</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
