@@ -656,8 +656,10 @@ code {
   align-items: start;
 }
 .feature-media { margin: 0; }
-.feature-media video {
+.feature-media video,
+.feature-media img {
   width: 100%;
+  height: auto;
   display: block;
   border-radius: 8px;
   border: 1px solid var(--border);
