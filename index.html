@@ -30,6 +30,7 @@
     <div class="container nav-inner">
       <a class="brand" href="#about">Umberto Tomasini</a>
       <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#clipstral">Clipstral</a>
         <a href="#news">News</a>
         <a href="#experience">Experience</a>
         <a href="#publications">Work</a>
@@ -62,9 +63,8 @@
         </aside>
 
         <div class="bio-col">
-          <h2 class="greeting">Ciao &#128075;</h2>
           <p class="lead">
-            I am an Applied AI Scientist at <a href="https://mistral.ai/" target="_blank" rel="noopener">Mistral AI</a> in Paris, where I work on multimodal foundation models, video understanding and embedding models. I led the training and release of <a href="https://huggingface.co/mistralai/mistral-multimodal-embed-1B" target="_blank" rel="noopener">Clipstral</a>, a state-of-the-art embedding model for text, images and videos.
+            I am an Applied AI Scientist at <a href="https://mistral.ai/" target="_blank" rel="noopener">Mistral AI</a> in Paris, where I work on multimodal foundation models, video understanding and embedding models. I led the training and release of <a href="https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B" target="_blank" rel="noopener">Clipstral</a>, a state-of-the-art embedding model for text, images and videos.
           </p>
           <p>
             Previously, I completed a <a href="https://infoscience.epfl.ch/entities/publication/9ea458e9-c2ed-4f23-84d4-c99c7ec1cb42" target="_blank" rel="noopener">PhD</a> at EPFL on scaling laws and generalization in deep learning, and interned as an Applied Scientist at AWS AI Labs in Pasadena, working on LLM reasoning with constraints. My studies were in theoretical physics at the University of Padova.
@@ -110,13 +110,46 @@
       </div>
     </section>
 
-    <section id="news" class="section section-alt">
+    <section id="clipstral" class="section section-alt">
+      <div class="container narrow">
+        <h2 class="section-title">Clipstral</h2>
+        <div class="feature">
+          <figure class="feature-media">
+            <video src="assets/clipstral_robotics.mp4" poster="assets/clipstral_robotics_poster.jpg" autoplay muted loop playsinline preload="metadata"
+              aria-label="Clipstral demo: finding the failed robot run among 100 attempts from a text description"></video>
+            <figcaption>Robotics demo: from a text description, the failed attempt is retrieved first among 100 runs.</figcaption>
+          </figure>
+          <div class="feature-body">
+            <p class="feature-lead">One embedding space for images, videos and multilingual text. Clipstral is Mistral AI's open-weight 1.2B embedding model for search, classification and curation of large media collections.</p>
+            <ul class="bullet-list">
+              <li>Strongest image and video retriever among open models up to 4B parameters.</li>
+              <li>Leads long-caption and multilingual retrieval (36 languages), with no fixed text length limit.</li>
+              <li>Accuracy stays stable from 224 to 1036 px, and video adds only a lightweight 4-layer encoder.</li>
+            </ul>
+            <div class="pub-links">
+              <a class="chip" href="https://arxiv.org/abs/2611.40240" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines"></i> Paper</a>
+              <a class="chip" href="https://mistral.ai/news/mistral-multimodal-embed" target="_blank" rel="noopener"><i class="fa-solid fa-newspaper"></i> Blog</a>
+              <a class="chip" href="https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B" target="_blank" rel="noopener"><i class="fa-solid fa-cube"></i> Model</a>
+              <a class="chip" href="https://github.com/mistral/mistral-multimodal-embed" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code &amp; demos</a>
+              <a class="chip" href="https://huggingface.co/datasets/mistralai/vstar-classification" target="_blank" rel="noopener"><i class="fa-solid fa-database"></i> V*-classification</a>
+              <button class="chip cite-btn" type="button" data-cite="clipstral2026">Cite</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="news" class="section">
       <div class="container narrow">
         <h2 class="section-title">News</h2>
         <ul class="news-list">
           <li>
+            <span class="news-date">Dec 2026</span>
+            <span>Released the Clipstral technical report on <a href="https://arxiv.org/abs/2611.40240" target="_blank" rel="noopener">arXiv</a>.</span>
+          </li>
+          <li>
             <span class="news-date">2026</span>
-            <span>Released <a href="https://huggingface.co/mistralai/mistral-multimodal-embed-1B" target="_blank" rel="noopener">Clipstral</a> (<code>mistral-multimodal-embed-1B</code>), a state-of-the-art image and video embedding model, along with the <a href="https://huggingface.co/datasets/mistralai/vstar-classification" target="_blank" rel="noopener">vstar-classification</a> image classification dataset on Hugging Face.</span>
+            <span>Released <a href="https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B" target="_blank" rel="noopener">Clipstral</a> (<code>Mistral-Multimodal-Embed-1B</code>), a state-of-the-art image and video embedding model, along with the <a href="https://huggingface.co/datasets/mistralai/vstar-classification" target="_blank" rel="noopener">vstar-classification</a> image classification dataset on Hugging Face.</span>
           </li>
           <li>
             <span class="news-date">Oct 2025</span>
@@ -150,7 +183,7 @@
       </div>
     </section>
 
-    <section id="experience" class="section">
+    <section id="experience" class="section section-alt">
       <div class="container narrow">
         <h2 class="section-title">Experience</h2>
         <div class="timeline">
@@ -163,7 +196,7 @@
               <span class="timeline-date">Oct 2025 &ndash; Present</span>
             </div>
             <ul class="bullet-list">
-              <li>First author and main lead of <a href="https://huggingface.co/mistralai/mistral-multimodal-embed-1B" target="_blank" rel="noopener">Clipstral</a>, an image and video embedder achieving state-of-the-art retrieval and classification performance, leading 512-GPU training, data curation, and evaluation (including releasing <a href="https://huggingface.co/datasets/mistralai/vstar-classification" target="_blank" rel="noopener">vstar-classification</a>).</li>
+              <li>First author and main lead of <a href="https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B" target="_blank" rel="noopener">Clipstral</a>, an image and video embedder achieving state-of-the-art retrieval and classification performance, leading 512-GPU training, data curation, and evaluation (including releasing <a href="https://huggingface.co/datasets/mistralai/vstar-classification" target="_blank" rel="noopener">vstar-classification</a>).</li>
               <li>Contributed to building video training, evaluation, and contrastive training pipelines across the stack, post-trained VLMs on video understanding, and curated large video and image datasets.</li>
               <li>Technical lead of 2&ndash;3 person teams on client projects for VLM and multimodal embedding training.</li>
             </ul>
@@ -200,7 +233,7 @@
       </div>
     </section>
 
-    <section id="publications" class="section section-alt">
+    <section id="publications" class="section">
       <div class="container narrow">
         <h2 class="section-title">Open Releases &amp; Publications</h2>
 
@@ -208,12 +241,17 @@
         <div class="pub-list">
           <article class="pub-item">
             <div class="pub-title">
-              <a href="https://huggingface.co/mistralai/mistral-multimodal-embed-1B" target="_blank" rel="noopener">Clipstral (mistral-multimodal-embed-1B)</a>
+              <a href="https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B" target="_blank" rel="noopener">Clipstral (Mistral-Multimodal-Embed-1B)</a>
               <span class="badge">Model Release</span>
             </div>
+            <p class="pub-authors"><strong>Umberto M. Tomasini</strong>, Federico Baldassarre, Rupert Menneer, et al.</p>
             <p class="pub-desc">State-of-the-art image and video embedding model trained at Mistral AI for multimodal retrieval and classification. First author and main lead.</p>
             <div class="pub-links">
-              <a class="chip" href="https://huggingface.co/mistralai/mistral-multimodal-embed-1B" target="_blank" rel="noopener"><i class="fa-solid fa-cube"></i> Hugging Face</a>
+              <a class="chip" href="https://arxiv.org/abs/2611.40240" target="_blank" rel="noopener">arXiv</a>
+              <a class="chip" href="https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B" target="_blank" rel="noopener"><i class="fa-solid fa-cube"></i> Hugging Face</a>
+              <a class="chip" href="https://github.com/mistral/mistral-multimodal-embed" target="_blank" rel="noopener">Code</a>
+              <a class="chip" href="https://mistral.ai/news/mistral-multimodal-embed" target="_blank" rel="noopener">Blog</a>
+              <button class="chip cite-btn" type="button" data-cite="clipstral2026">Cite</button>
             </div>
           </article>
 
@@ -306,7 +344,7 @@
       </div>
     </section>
 
-    <section id="talks" class="section">
+    <section id="talks" class="section section-alt">
       <div class="container narrow">
         <h2 class="section-title">Selected Talks &amp; Outreach</h2>
         <ul class="compact-list">
