@@ -247,6 +247,14 @@ code {
   text-decoration: none;
 }
 
+.hugging-face-icon {
+  flex: none;
+  width: 1.1em;
+  height: 1.1em;
+  background-color: currentColor;
+  mask: url('assets/hugging-face-mono.png') center / contain no-repeat;
+}
+
 .cv-pill {
   font-family: 'Instrument Sans', sans-serif;
   font-size: 0.78rem;
